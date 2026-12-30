@@ -1,0 +1,50 @@
+body {
+  font-family: system-ui, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+body {
+  color: #1f2933;
+  background: #ffffff;
+}
+
+header {
+  color: #ffffff;
+  background: #0b5d3b;
+}
+
+.button {
+  color: #ffffff;
+  background: #0b5d3b;
+}
+body {
+  margin: 0;
+}
+
+header, main, footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 26px;
+  }
+
+  .button {
+    display: block;
+    text-align: center;
+  }
+}
